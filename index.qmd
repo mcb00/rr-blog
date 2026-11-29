@@ -1,20 +1,51 @@
 ---
-title: "Posts"
+title: "Random Realizations"
 aliases:
   - archive.html
 listing:
+  id: recent-posts
   contents: posts
   sort: "date desc"
   type: default
-  categories: true
+  categories: false
   sort-ui: false
   filter-ui: false
-  fields: [date, title, categories]
+  fields: [date, title]
+  max-items: 8
   feed: 
     items: 5
     categories: [python]
-page-layout: full
+page-layout: article
 title-block-banner: false
 ---
+
+Writing on machine learning, statistics, and the mathematical ideas underneath the tools — with working code and enough depth to be useful.
+
+---
+
+## Handbooks
+
+Structured, long-form guides — each one a self-contained path through a topic.
+
+::: {.handbook-entry}
+[**The Gradient Boosting Handbook**](handbooks/gradient-boosting/gradient-boosting.qmd)
+
+A complete guide to gradient boosting: the mathematics, the algorithms, and the practice. From intuition and from-scratch implementations to XGBoost theory and applied techniques. 12 chapters across four parts.
+:::
+
+---
+
+## Recent Posts
+
+::: {#recent-posts}
+:::
+
+[All posts →](archive.html)
+
+---
+
+## Topics
+
+[gradient boosting](archive.html#category=gradient-boosting) · [xgboost](archive.html#category=xgboost) · [from scratch](archive.html#category=from-scratch) · [statistics](archive.html#category=statistics) · [bayesian](archive.html#category=bayesian) · [causal inference](archive.html#category=causal-inference) · [python](archive.html#category=python)
 
 

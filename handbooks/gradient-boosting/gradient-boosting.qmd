@@ -20,3 +20,31 @@ In Part III, we build the intuition behind XGBoost, walking through derivations 
 
 In Part IV, I give you my practical techniques for solving real machine learning problems with XGBoost, including regression, classification, hyperparameter tuning, and interpretability.
 
+---
+
+## Contents
+
+**Part I — Gradient Boosting Foundations**
+
+1. [Gradient Boosting Intuition](../../posts/gradient-boosting-machine-from-scratch/index.html)
+2. [Gradient Descent](../../posts/get-down-with-gradient-descent/index.html)
+3. [Gradient Boosting as Gradient Descent](../../posts/how-gradient-boosting-does-gradient-descent/index.html)
+4. [Loss Functions](../../posts/gradient-boosting-machine-with-any-loss-function/index.html)
+5. [Multi-Class Classification](../../posts/gradient-boosting-multi-class-classification-from-scratch/index.html)
+
+**Part II — Decision Trees**
+
+6. [Why Boost with Decision Trees](../../posts/consider-the-decision-tree/index.html)
+7. [Decision Tree from Scratch](../../posts/decision-tree-from-scratch/index.html)
+
+**Part III — XGBoost Theory**
+
+8. [Deriving XGBoost](../../posts/xgboost-explained/index.html)
+9. [XGBoost from Scratch](../../posts/xgboost-from-scratch/index.html)
+
+**Part IV — Gradient Boosting in Practice**
+
+10. [Regression](../../posts/xgboost-for-regression-in-python/index.html)
+11. [Classification](../../posts/xgboost-for-classification-in-python/index.html)
+12. [Hyperparameter Tuning](../../posts/xgboost-parameter-tuning-with-optuna/index.html)
+

@@ -47,19 +47,10 @@ p, li {
   line-height: 1.75;
 }
 
-// Mute and simplify the handbook breadcrumb box
-#quarto-margin-sidebar ~ .quarto-title-block .quarto-categories,
-nav#quarto-breadcrumbs {
-  font-size: 0.8rem;
-  color: var(--bs-secondary-color);
-}
-
-// Remove the heavy border/background from the chapter breadcrumb banner
+// Breadcrumb: remove the teal box, render as plain muted text
 .quarto-title-banner {
   background: none !important;
-  border: none !important;
-  padding-top: 0.5rem !important;
-  padding-bottom: 0 !important;
+  padding: 0 !important;
   margin-bottom: 0 !important;
 }
 
@@ -67,13 +58,23 @@ nav#quarto-breadcrumbs {
   color: inherit !important;
 }
 
-// Handbook breadcrumb: mute the teal color, remove box
-.chapter-nav, .quarto-listing-category-title {
-  font-size: 0.8rem;
+// The breadcrumb nav row itself
+.quarto-page-breadcrumbs {
+  font-size: 0.78rem !important;
   font-weight: 500;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
   color: var(--bs-secondary-color) !important;
+  margin-bottom: 0.4rem;
+}
+
+.quarto-page-breadcrumbs a {
+  color: var(--bs-secondary-color) !important;
+  text-decoration: none;
+}
+
+.quarto-page-breadcrumbs a:hover {
+  color: var(--bs-body-color) !important;
+  text-decoration: underline;
 }
 
 // Sidebar: smaller font, better wrapping
@@ -123,6 +124,39 @@ body.quarto-dark code:not(.sourceCode) {
 body.quarto-dark pre.sourceCode,
 body.quarto-dark div.sourceCode {
   background-color: #1e2127 !important;
+}
+
+// Homepage handbook entry block
+.handbook-entry {
+  border-left: 3px solid var(--bs-primary);
+  padding: 0.6rem 0 0.6rem 1.1rem;
+  margin: 1rem 0 1.5rem 0;
+}
+
+.handbook-entry p {
+  margin-bottom: 0;
+}
+
+// Topics row
+.topics-row a {
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--bs-body-color);
+  border-bottom: 1px solid var(--bs-border-color);
+  padding-bottom: 1px;
+}
+
+.topics-row a:hover {
+  color: var(--bs-primary);
+  border-bottom-color: var(--bs-primary);
+}
+
+// "All posts" link after listing
+.quarto-listing + p a,
+#recent-posts + p a {
+  font-size: 0.88rem;
+  font-weight: 500;
 }
 
 // Navbar: white in light with a subtle border; blend into dark body
