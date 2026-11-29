@@ -1,6 +1,22 @@
 ---
-title: "Gradient Boosting Handbook"
+title: "The Gradient Boosting Handbook"
 sidebar: gradient-boosting
 ---
 
-# Gradient Boosting Handbook
+
+Gradient boosting models are the workhorses of the predictive modeling world.
+They are the go-to first choice for regression and classification problems on tabular data.
+That's because they are accurate, reliable, easy to use, cheap to train, fast to predict, and generally hard to screw up.
+They can handle data that's messy, missing, high-dimensional, non-linear, full of interactions, and of mixed data types without being fussy about it.
+Even in a world with deep nets and generative AI, these algorithms still easily earn their keep.
+If you are a data science practicioner or researcher, It is therefore worth developing a deep understanding of how these models work and how to use them effectively.
+This book will help you do both.
+
+In Part I, we develop the intuition behind the classic gradient boosting algorithms by working through the key mathematical concepts from the original gradient boosting paper and implementing the algorithms from scratch.
+
+In Part II, we break down the decision tree, implementing it from scratch and discussing why it works so well in ensembles.
+
+In Part III, we build the intuition behind XGBoost, walking through derivations of the key ideas in the paper and implementing the core statistical learning algorithm from scratch.
+
+In Part IV, I give you my practical techniques for solving real machine learning problems with XGBoost, including regression, classification, hyperparameter tuning, and interpretability.
+
