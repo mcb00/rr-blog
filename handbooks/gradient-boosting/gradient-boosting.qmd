@@ -1,0 +1,6 @@
+---
+title: "Gradient Boosting Handbook"
+sidebar: gradient-boosting
+---
+
+# Gradient Boosting Handbook

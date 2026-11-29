@@ -26,6 +26,45 @@ website:
     image-height: 630
     title: "Random Realizations"
     description: "A blog about data science, statistics, machine learning, and the scientific method"
+  sidebar:
+    - id: gradient-boosting
+      title: "Gradient Boosting Series"
+      header: "Gradient Boosting"
+      contents:
+        - text: "Gradient Boosting Handbook"
+          href: handbooks/gradient-boosting/gradient-boosting.qmd
+        - section: "Part I — Foundations"
+          contents:
+            - text: 1. Intuition"
+              href: posts/gradient-boosting-machine-from-scratch/index.html
+            - text: "2. Gradient Descent"
+              href: posts/get-down-with-gradient-descent/index.html
+            - text: "3. Gradient Boosting as Gradient Descent"
+              href: posts/how-gradient-boosting-does-gradient-descent/index.html
+            - text: "4. Loss Functions"
+              href: posts/gradient-boosting-machine-with-any-loss-function/index.html
+            - text: "5. Multi-Class Classification"
+              href: posts/gradient-boosting-multi-class-classification-from-scratch/index.html
+        - section: "Part II — Decision Trees"
+          contents:
+            - text: "6. Why Boost with Decision Trees"
+              href: posts/consider-the-decision-tree/index.html
+            - text: "7. Decision Tree from Scratch"
+              href: posts/decision-tree-from-scratch/index.html
+        - section: "Part III — XGBoost Theory"
+          contents:
+            - text: "8. Deriving XGBoost"
+              href: posts/xgboost-explained/index.html
+            - text: "9. XGBoost from Scratch"
+              href: posts/xgboost-from-scratch/index.html
+        - section: "Part IV — XGBoost in Practice"
+          contents:
+            - text: "10. Regression"
+              href: posts/xgboost-for-regression-in-python/index.html
+            - text: "11. Classification"
+              href: posts/xgboost-for-classification-in-python/index.html
+            - text: "12. Hyperparameter Tuning"
+              href: posts/xgboost-parameter-tuning-with-optuna/index.html
   navbar:
     background: dark
     logo: logo.png
