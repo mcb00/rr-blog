@@ -28,14 +28,14 @@ website:
     description: "A blog about data science, statistics, machine learning, and the scientific method"
   sidebar:
     - id: gradient-boosting
-      title: "Gradient Boosting Series"
-      header: "Gradient Boosting"
+      title: "Gradient Boosting Handbook"
+      header: "Gradient Boosting Handbook"
       contents:
         - text: "Gradient Boosting Handbook"
           href: handbooks/gradient-boosting/gradient-boosting.qmd
-        - section: "Part I — Foundations"
+        - section: "Part I — Gradient Boosting Foundations"
           contents:
-            - text: 1. Intuition"
+            - text: 1. Gradient Boosting Intuition"
               href: posts/gradient-boosting-machine-from-scratch/index.html
             - text: "2. Gradient Descent"
               href: posts/get-down-with-gradient-descent/index.html
@@ -57,7 +57,7 @@ website:
               href: posts/xgboost-explained/index.html
             - text: "9. XGBoost from Scratch"
               href: posts/xgboost-from-scratch/index.html
-        - section: "Part IV — XGBoost in Practice"
+        - section: "Part IV — Gradient Boosting in Practice"
           contents:
             - text: "10. Regression"
               href: posts/xgboost-for-regression-in-python/index.html
