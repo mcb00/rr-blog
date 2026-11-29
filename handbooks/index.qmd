@@ -1,0 +1,9 @@
+---
+title: "Handbooks"
+---
+
+Handbooks are long-form, structured collections of posts organized into a cohesive learning journey.
+
+## [The Gradient Boosting Handbook](gradient-boosting/gradient-boosting.qmd)
+
+Gradient boosting models are the workhorses of the predictive modeling world. This handbook takes you from the foundational math and from-scratch implementations all the way to practical XGBoost usage — covering gradient descent, loss functions, decision trees, XGBoost theory, and hyperparameter tuning.

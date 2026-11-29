@@ -73,11 +73,9 @@ website:
         href: about.qmd
       - text: Subscribe
         href: subscribe.qmd
-      - text: Series
-        menu:
-          - text: Gradient Boosting Series
-            href: gradient-boosting-series.qmd
-          
+      - text: Handbooks
+        href: handbooks/index.qmd
+      
     tools:
       - icon: github
         href: https://github.com/mcb00
