@@ -1,0 +1,137 @@
+/*-- scss:defaults --*/
+
+// Navbar — white in light mode, matches body in dark mode
+$navbar-bg: #ffffff !default;
+$navbar-fg: #2c3e50 !default;
+$navbar-hl: #18bc9c !default;
+
+// Typography
+$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !default;
+$font-family-monospace: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, monospace !default;
+$font-size-root: 17px !default;
+$line-height-base: 1.7 !default;
+
+// Heading sizes — tighten the scale
+$h1-font-size: 1.9rem !default;
+$h2-font-size: 1.45rem !default;
+$h3-font-size: 1.2rem !default;
+$h4-font-size: 1.05rem !default;
+$headings-font-weight: 600 !default;
+$headings-line-height: 1.25 !default;
+
+// Code blocks
+$code-block-bg: #f6f7f9 !default;
+$code-block-border-left: false !default;
+
+// TOC
+$toc-font-size: 0.82rem !default;
+
+// Sidebar
+$sidebar-font-size: 0.85rem !default;
+
+/*-- scss:uses --*/
+@use "sass:color";
+
+/*-- scss:rules --*/
+
+// Import Inter and JetBrains Mono from Google Fonts
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+// Constrain prose content width for readability
+.page-layout-article #quarto-content .quarto-container {
+  max-width: 860px;
+}
+
+// Body text: slightly more spacing for long-form reading
+p, li {
+  line-height: 1.75;
+}
+
+// Mute and simplify the handbook breadcrumb box
+#quarto-margin-sidebar ~ .quarto-title-block .quarto-categories,
+nav#quarto-breadcrumbs {
+  font-size: 0.8rem;
+  color: var(--bs-secondary-color);
+}
+
+// Remove the heavy border/background from the chapter breadcrumb banner
+.quarto-title-banner {
+  background: none !important;
+  border: none !important;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.quarto-title-banner .quarto-title {
+  color: inherit !important;
+}
+
+// Handbook breadcrumb: mute the teal color, remove box
+.chapter-nav, .quarto-listing-category-title {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--bs-secondary-color) !important;
+}
+
+// Sidebar: smaller font, better wrapping
+.sidebar-navigation .sidebar-item-text {
+  font-size: 0.83rem;
+  line-height: 1.4;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.sidebar-navigation .sidebar-section-item {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bs-secondary-color);
+}
+
+// Post listing: clean up the date column
+.quarto-post .metadata {
+  font-size: 0.82rem;
+  color: var(--bs-secondary-color);
+}
+
+// Category tags in listing: more restrained
+.quarto-category {
+  font-size: 0.72rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 2px !important;
+}
+
+// Code blocks: slightly more padding, subtle border radius
+pre.sourceCode {
+  border-radius: 4px;
+  font-size: 0.84em;
+}
+
+// Dark mode: fix inline code (white-on-white in darkly)
+body.quarto-dark code:not(.sourceCode) {
+  background-color: #2d3139;
+  color: #abb2bf;
+}
+
+// Dark mode: fix code block background
+body.quarto-dark pre.sourceCode,
+body.quarto-dark div.sourceCode {
+  background-color: #1e2127 !important;
+}
+
+// Navbar: white in light with a subtle border; blend into dark body
+.navbar {
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  box-shadow: none;
+}
+
+body.quarto-dark .navbar {
+  background-color: #222831 !important;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}

@@ -85,10 +85,10 @@ website:
         text: Matt on Linkedin
 format:
   html:
-    theme: yeti # zephyr
-      # light: flatly
-      # dark: darkly
-    css: styles.css
+    theme:
+      light: [flatly, theme.scss]
+      dark: [darkly, theme.scss]
+    respect-user-color-scheme: true
     include-in-header:
       - includes/umami.html
 
