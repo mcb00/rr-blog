@@ -67,7 +67,7 @@ website:
             - text: "12. Hyperparameter Tuning"
               href: posts/xgboost-parameter-tuning-with-optuna/index.html
   navbar:
-    background: dark
+    background: primary # dark
     logo: logo.png
     right:
       - text: Writing
@@ -89,8 +89,8 @@ website:
 format:
   html:
     theme:
-      light: [flatly, theme.scss]
-      dark: [darkly, theme.scss]
+      light: [cosmo] 
+      dark: [cyborg] 
     respect-user-color-scheme: true
     include-in-header:
       - includes/umami.html

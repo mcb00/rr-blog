@@ -25,7 +25,7 @@ You can of course browse the listing of [blog posts](/writing.qmd), go deep in o
 
 ---
 
-## Books
+## Book
 ::: {.handbook-entry}
 [**The Art of Gradient Boosting**](books/gradient-boosting/gradient-boosting.qmd)
 
@@ -33,6 +33,13 @@ Intuitive and uncompromising explanations of the theory, clear implementations o
 Readers say it's the best reference on the subject anywhere on the internet.
 
 :::
+
+---
+
+## Topics
+
+[gradient boosting](writing.qmd#category=gradient%20boosting) · [xgboost](writing.qmd#category=xgboost) · [from scratch](writing.qmd#category=from%20scratch) · [statistics](writing.qmd#category=statistics) · [bayesian](writing.qmd#category=bayesian) · [causal inference](writing.qmd#category=causal%20inference) · [python](writing.qmd#category=python)
+
 
 ---
 
@@ -46,12 +53,6 @@ Readers say it's the best reference on the subject anywhere on the internet.
 
 
 ---
-
-## Topics
-
-[gradient boosting](writing.qmd#category=gradient%20boosting) · [xgboost](writing.qmd#category=xgboost) · [from scratch](writing.qmd#category=from%20scratch) · [statistics](writing.qmd#category=statistics) · [bayesian](writing.qmd#category=bayesian) · [causal inference](writing.qmd#category=causal%20inference) · [python](writing.qmd#category=python)
-
---- 
 
 ## Recent Posts
 
