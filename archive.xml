@@ -19,10 +19,11 @@
 <generator>quarto-1.10.19</generator>
 <lastBuildDate>Wed, 11 Nov 2026 08:00:00 GMT</lastBuildDate>
 <item>
-  <title>Causality Part I — the Prediction-Decision Gap</title>
+  <title>Causality and the Prediction-Decision Gap</title>
   <dc:creator>Matt Bowers</dc:creator>
-  <link>https://randomrealizations.com/posts/causality-part-1-the-prediction-decision-gap/</link>
+  <link>https://randomrealizations.com/posts/causality-and-the-prediction-decision-gap/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -137,7 +138,7 @@ font-style: inherit;">"sessions"</span>)</span>
 <div class="cell-output cell-output-display" data-execution_count="49">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://randomrealizations.com/posts/causality-part-1-the-prediction-decision-gap/part_1_files/figure-html/cell-2-output-1.svg" class="img-fluid figure-img" alt="A causal DAG where Notifications causes Sessions."></p>
+<p><img src="https://randomrealizations.com/posts/causality-and-the-prediction-decision-gap/part_1_files/figure-html/cell-2-output-1.svg" class="img-fluid figure-img" alt="A causal DAG where Notifications causes Sessions."></p>
 <figcaption>A causal diagram showing that notifications causes sessions. If you’re unfamiliar with causal diagrams, just read arrows as pointing from cause to effect</figcaption>
 </figure>
 </div>
@@ -238,7 +239,7 @@ font-style: inherit;">"notifications"</span>)</span>
 <div class="cell-output cell-output-display" data-execution_count="50">
 <div>
 <figure class="figure">
-<p><img src="https://randomrealizations.com/posts/causality-part-1-the-prediction-decision-gap/part_1_files/figure-html/cell-3-output-1.svg" class="img-fluid figure-img" alt="A causal DAG where Sessions causes Seeing the Prompt, which causes Notifications to be enabled."></p>
+<p><img src="https://randomrealizations.com/posts/causality-and-the-prediction-decision-gap/part_1_files/figure-html/cell-3-output-1.svg" class="img-fluid figure-img" alt="A causal DAG where Sessions causes Seeing the Prompt, which causes Notifications to be enabled."></p>
 </figure>
 </div>
 </div>
@@ -338,7 +339,7 @@ font-style: inherit;">"sessions"</span>)</span>
 <div class="cell-output cell-output-display" data-execution_count="51">
 <div>
 <figure class="figure">
-<p><img src="https://randomrealizations.com/posts/causality-part-1-the-prediction-decision-gap/part_1_files/figure-html/cell-4-output-1.svg" class="img-fluid figure-img" alt="A causal DAG where Invite is a common cause of both Notifications and Sessions."></p>
+<p><img src="https://randomrealizations.com/posts/causality-and-the-prediction-decision-gap/part_1_files/figure-html/cell-4-output-1.svg" class="img-fluid figure-img" alt="A causal DAG where Invite is a common cause of both Notifications and Sessions."></p>
 </figure>
 </div>
 </div>
@@ -466,7 +467,7 @@ font-style: inherit;">" reduces sessions"</span>)</span>
 <div class="cell-output cell-output-display" data-execution_count="52">
 <div>
 <figure class="figure">
-<p><img src="https://randomrealizations.com/posts/causality-part-1-the-prediction-decision-gap/part_1_files/figure-html/cell-5-output-1.svg" class="img-fluid figure-img" alt="A causal DAG where Invite is a common cause of Notifications and Sessions, and Notifications reduces Sessions."></p>
+<p><img src="https://randomrealizations.com/posts/causality-and-the-prediction-decision-gap/part_1_files/figure-html/cell-5-output-1.svg" class="img-fluid figure-img" alt="A causal DAG where Invite is a common cause of Notifications and Sessions, and Notifications reduces Sessions."></p>
 </figure>
 </div>
 </div>
@@ -649,7 +650,7 @@ font-style: inherit;"> increases survival"</span>)</span>
 <div class="cell-output cell-output-display" data-execution_count="53">
 <div>
 <figure class="figure">
-<p><img src="https://randomrealizations.com/posts/causality-part-1-the-prediction-decision-gap/part_1_files/figure-html/cell-6-output-1.svg" class="img-fluid figure-img" alt="A causal DAG showing Asthma increasing ICU admission policy, Asthma reducing survival, and ICU strongly increasing survival."></p>
+<p><img src="https://randomrealizations.com/posts/causality-and-the-prediction-decision-gap/part_1_files/figure-html/cell-6-output-1.svg" class="img-fluid figure-img" alt="A causal DAG showing Asthma increasing ICU admission policy, Asthma reducing survival, and ICU strongly increasing survival."></p>
 </figure>
 </div>
 </div>
@@ -806,7 +807,7 @@ font-style: inherit;">"#d3d3d3"</span>)</span>
 <div class="cell-output cell-output-display" data-execution_count="61">
 <div>
 <figure class="figure">
-<p><img src="https://randomrealizations.com/posts/causality-part-1-the-prediction-decision-gap/part_1_files/figure-html/cell-7-output-1.svg" class="img-fluid figure-img" alt="A causal DAG showing a new model policy where Asthma reduces predicted risk and ICU admission, Asthma reduces survival, and ICU strongly increases survival."></p>
+<p><img src="https://randomrealizations.com/posts/causality-and-the-prediction-decision-gap/part_1_files/figure-html/cell-7-output-1.svg" class="img-fluid figure-img" alt="A causal DAG showing a new model policy where Asthma reduces predicted risk and ICU admission, Asthma reduces survival, and ICU strongly increases survival."></p>
 </figure>
 </div>
 </div>
@@ -836,7 +837,7 @@ font-style: inherit;">"#d3d3d3"</span>)</span>
 
  ]]></description>
   <category>causal inference</category>
-  <guid>https://randomrealizations.com/posts/causality-part-1-the-prediction-decision-gap/</guid>
+  <guid>https://randomrealizations.com/posts/causality-and-the-prediction-decision-gap/</guid>
   <pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
   <media:content url="https://randomrealizations.com/enso-thumbnail.jpg" medium="image" type="image/jpeg"/>
 </item>
@@ -845,6 +846,7 @@ font-style: inherit;">"#d3d3d3"</span>)</span>
   <dc:creator>Matt Bowers</dc:creator>
   <link>https://randomrealizations.com/posts/t-test-is-ols/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -1093,6 +1095,7 @@ Regression p-value: 0.002190</code></pre>
   <dc:creator>Matt Bowers</dc:creator>
   <link>https://randomrealizations.com/posts/logistic-regression-with-pytorch/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -2351,6 +2354,7 @@ font-style: inherit;">%"</span>)</span></code></pre></div></div>
   <dc:creator>Matt Bowers</dc:creator>
   <link>https://randomrealizations.com/posts/bayesian-modeling-primer/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -3771,6 +3775,7 @@ font-style: inherit;">'</span>)</span></code></pre></div></div>
   <dc:creator>Matt Bowers</dc:creator>
   <link>https://randomrealizations.com/posts/traditional-vs-roth-401k/</link>
   <description><![CDATA[ 
+
 
 
 

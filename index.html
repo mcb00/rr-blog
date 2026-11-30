@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Posts – Random Realizations</title>
+<title>Random Realizations</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -45,10 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-44053101baaf550ac650fb93d5547278.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6a526a6abd650b016f99282c793f4654.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-44053101baaf550ac650fb93d5547278.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-efeb648c893a86541b786b39bfd91b37.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-28406a86781bf5a4a3407d45da86e2c4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-df99035143c054664f71db88fca34756.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-28406a86781bf5a4a3407d45da86e2c4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,20 +83,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-recent-posts .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-recent-posts'] = new List('listing-recent-posts', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -137,7 +141,6 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles.css">
 <link rel="alternate" type="application/rss+xml" title="Random Realizations" href="index.xml" data-external="1"><meta property="og:title" content="Random Realizations">
 <meta property="og:description" content="A blog about data science, statistics, machine learning, and the scientific method">
 <meta property="og:image" content="https://randomrealizations.com/opengraph.png">
@@ -148,7 +151,178 @@ window.Quarto = {
 <link rel="canonical" href="https://randomrealizations.com/" />
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -170,6 +344,14 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./books/index.html"> 
+<span class="menu-text">Books</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
@@ -177,44 +359,33 @@ window.Quarto = {
     <a class="nav-link" href="./subscribe.html"> 
 <span class="menu-text">Subscribe</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-series" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Series</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-series">    
-        <li>
-    <a class="dropdown-item" href="./gradient-boosting-series.html">
- <span class="dropdown-text">Gradient Boosting Series</span></a>
-  </li>  
-    </ul>
-  </li>
 </ul>
           </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
+            <div class="quarto-navbar-tools tools-wide">
     <a href="https://github.com/mcb00" title="Matt on Github" class="quarto-navigation-tool px-1" aria-label="Matt on Github"><i class="bi bi-github"></i></a>
     <a href="https://www.linkedin.com/in/matt-bowers" title="Matt on Linkedin" class="quarto-navigation-tool px-1" aria-label="Matt on Linkedin"><i class="bi bi-linkedin"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(23)</span></div><div class="category" data-category="YmF5ZXNpYW4=">bayesian <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YmxvZ2dpbmc=">blogging <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Y2F1c2FsJTIwaW5mZXJlbmNl">causal inference <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZnJvbSUyMHNjcmF0Y2g=">from scratch <span class="quarto-category-count">(6)</span></div><div class="category" data-category="Z3JhZGllbnQlMjBib29zdGluZw==">gradient boosting <span class="quarto-category-count">(12)</span></div><div class="category" data-category="cGFuZGFz">pandas <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cGVyc29uYWwlMjBmaW5hbmNl">personal finance <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHlTcGFyaw==">PySpark <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cHl0aG9u">python <span class="quarto-category-count">(14)</span></div><div class="category" data-category="cHl0b3JjaA==">pytorch <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3RhdGlzdGljcw==">statistics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dHV0b3JpYWw=">tutorial <span class="quarto-category-count">(7)</span></div><div class="category" data-category="eGdib29zdA==">xgboost <span class="quarto-category-count">(5)</span></div></div></div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Posts</h1>
+<h1 class="title">Random Realizations</h1>
 </div>
 
 
 
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta">
 
     
   
@@ -226,25 +397,44 @@ window.Quarto = {
 </header>
 
 
-
-
-
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<p>Well hello there, welcome to <em>Random Realizations</em>! This is my little corner of the internet where I write mostly about the data science topics I’ve been learning. You can of course browse the listing of <a href="./writing.html">blog posts</a>, go deep in one of the <a href="./books/index.html">books</a>, and <a href="./subscribe.html">subscribe</a> to get an email from me about once a year.</p>
+<hr>
+<section id="books" class="level2">
+<h2 class="anchored" data-anchor-id="books">Books</h2>
+<div class="handbook-entry">
+<p><a href="./books/gradient-boosting/gradient-boosting.html"><strong>The Art of Gradient Boosting</strong></a></p>
+<p>Intuitive and uncompromising explanations of the theory, clear implementations of the key algorithms, and how to use the modern gradient boosting libraries to solve applied problems at a world class level. Readers say it’s the best reference on the subject anywhere on the internet.</p>
+</div>
+<hr>
+</section>
+<section id="featured-posts" class="level2">
+<h2 class="anchored" data-anchor-id="featured-posts">Featured Posts</h2>
+<ul>
+<li><a href="posts/xgboost-parameter-tuning-with-optuna/index.html">The Ultimate Guide to XGBoost Parameter Tuning</a></li>
+<li><a href="posts/xgboost-from-scratch/index.html">XGBoost from Scratch</a></li>
+<li><a href="posts/xgboost-for-classification-in-python/index.html">XGBoost for Binary and Multi-Class Classification in Python</a></li>
+<li><a href="posts/shap-from-scratch/index.html">SHAP from Scratch</a></li>
+<li><a href="posts/bayesian-modeling-primer/index.html">Bayesian Modeling Primer</a></li>
+</ul>
+<hr>
+</section>
+<section id="topics" class="level2">
+<h2 class="anchored" data-anchor-id="topics">Topics</h2>
+<p><a href="./writing.html#category=gradient boosting">gradient boosting</a> · <a href="./writing.html#category=xgboost">xgboost</a> · <a href="./writing.html#category=from scratch">from scratch</a> · <a href="./writing.html#category=statistics">statistics</a> · <a href="./writing.html#category=bayesian">bayesian</a> · <a href="./writing.html#category=causal inference">causal inference</a> · <a href="./writing.html#category=python">python</a></p>
+<hr>
+</section>
+<section id="recent-posts" class="level2">
+<h2 class="anchored" data-anchor-id="recent-posts">Recent Posts</h2>
+<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="Y2F1c2FsJTIwaW5mZXJlbmNl" data-listing-date-sort="1794384000000" data-listing-file-modified-sort="1794797982638" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2116">
+<div class="quarto-post image-right" data-index="0" data-categories="Y2F1c2FsJTIwaW5mZXJlbmNl" data-listing-date-sort="1794384000000" data-listing-file-modified-sort="1796012143820" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2116">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/causality-part-1-the-prediction-decision-gap/index.html" class="no-external">Causality Part I — the Prediction-Decision Gap</a>
+<a href="./posts/causality-and-the-prediction-decision-gap/index.html" class="no-external">Causality and the Prediction-Decision Gap</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2F1c2FsJTIwaW5mZXJlbmNl'); return false;">causal inference</div>
-
-</div>
 </div>
 <div class="metadata">
-<a href="./posts/causality-part-1-the-prediction-decision-gap/index.html" class="no-external">
+<a href="./posts/causality-and-the-prediction-decision-gap/index.html" class="no-external">
 <div class="listing-date">
 Nov 11, 2026
 </div>
@@ -256,11 +446,6 @@ Nov 11, 2026
 <h3 class="no-anchor listing-title">
 <a href="./posts/t-test-is-ols/index.html" class="no-external">The t-test is a Special Case of OLS (aka my attempt to write a quick post)</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('c3RhdGlzdGljcw=='); return false;">statistics</div>
-
-</div>
 </div>
 <div class="metadata">
 <a href="./posts/t-test-is-ols/index.html" class="no-external">
@@ -275,15 +460,6 @@ Jan 19, 2026
 <h3 class="no-anchor listing-title">
 <a href="./posts/logistic-regression-with-pytorch/index.html" class="no-external">Logistic Regression with PyTorch</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dHV0b3JpYWw='); return false;">tutorial</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0b3JjaA=='); return false;">pytorch</div>
-
-</div>
 </div>
 <div class="metadata">
 <a href="./posts/logistic-regression-with-pytorch/index.html" class="no-external">
@@ -298,13 +474,6 @@ Jul 4, 2025
 <h3 class="no-anchor listing-title">
 <a href="./posts/bayesian-modeling-primer/index.html" class="no-external">Bayesian Modeling Primer</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('YmF5ZXNpYW4='); return false;">bayesian</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-</div>
 </div>
 <div class="metadata">
 <a href="./posts/bayesian-modeling-primer/index.html" class="no-external">
@@ -319,11 +488,6 @@ Jun 4, 2025
 <h3 class="no-anchor listing-title">
 <a href="./posts/traditional-vs-roth-401k/index.html" class="no-external">Analyzing After Tax Retirement Income: Roth vs.&nbsp;Traditional 401(k)</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cGVyc29uYWwlMjBmaW5hbmNl'); return false;">personal finance</div>
-
-</div>
 </div>
 <div class="metadata">
 <a href="./posts/traditional-vs-roth-401k/index.html" class="no-external">
@@ -333,409 +497,31 @@ Dec 14, 2024
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="cHl0aG9uJTJDZnJvbSUyMHNjcmF0Y2g=" data-listing-date-sort="1722754800000" data-listing-file-modified-sort="1792820218775" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2625">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/shap-from-scratch/index.html" class="no-external">SHAP from Scratch</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZnJvbSUyMHNjcmF0Y2g='); return false;">from scratch</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/shap-from-scratch/index.html" class="no-external">
-<div class="listing-date">
-Aug 4, 2024
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-categories="cHl0aG9uJTJDdHV0b3JpYWwlMkNncmFkaWVudCUyMGJvb3N0aW5nJTJDeGdib29zdA==" data-listing-date-sort="1703577600000" data-listing-file-modified-sort="1792820218780" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2649">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/xgboost-parameter-tuning-with-optuna/index.html" class="no-external">The Ultimate Guide to XGBoost Parameter Tuning</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dHV0b3JpYWw='); return false;">tutorial</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('eGdib29zdA=='); return false;">xgboost</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/xgboost-parameter-tuning-with-optuna/index.html" class="no-external">
-<div class="listing-date">
-Dec 26, 2023
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-categories="cHl0aG9uJTJDdHV0b3JpYWwlMkNncmFkaWVudCUyMGJvb3N0aW5nJTJDeGdib29zdA==" data-listing-date-sort="1701158400000" data-listing-file-modified-sort="1792820218778" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1314">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/xgboost-for-classification-in-python/index.html" class="no-external">XGBoost for Binary and Multi-Class Classification in Python</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dHV0b3JpYWw='); return false;">tutorial</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('eGdib29zdA=='); return false;">xgboost</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/xgboost-for-classification-in-python/index.html" class="no-external">
-<div class="listing-date">
-Nov 28, 2023
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="8" data-categories="cHl0aG9uJTJDZ3JhZGllbnQlMjBib29zdGluZyUyQ2Zyb20lMjBzY3JhdGNo" data-listing-date-sort="1697353200000" data-listing-file-modified-sort="1792820218771" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2041">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/gradient-boosting-multi-class-classification-from-scratch/index.html" class="no-external">Gradient Boosting Multi-Class Classification from Scratch</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZnJvbSUyMHNjcmF0Y2g='); return false;">from scratch</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/gradient-boosting-multi-class-classification-from-scratch/index.html" class="no-external">
-<div class="listing-date">
-Oct 15, 2023
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="9" data-categories="cHl0aG9uJTJDdHV0b3JpYWwlMkNncmFkaWVudCUyMGJvb3N0aW5nJTJDeGdib29zdA==" data-listing-date-sort="1695020400000" data-listing-file-modified-sort="1792820218779" data-listing-date-modified-sort="1700208000000" data-listing-reading-time-sort="12" data-listing-word-count-sort="2277">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/xgboost-for-regression-in-python/index.html" class="no-external">XGBoost for Regression in Python</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dHV0b3JpYWw='); return false;">tutorial</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('eGdib29zdA=='); return false;">xgboost</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/xgboost-for-regression-in-python/index.html" class="no-external">
-<div class="listing-date">
-Sep 18, 2023
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="10" data-categories="cHl0aG9uJTJDdHV0b3JpYWwlMkNibG9nZ2luZw==" data-listing-date-sort="1693983600000" data-listing-file-modified-sort="1792820218761" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4229">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/blogging-with-quarto-and-jupyter/index.html" class="no-external">Blogging with Quarto and Jupyter: The Complete Guide</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dHV0b3JpYWw='); return false;">tutorial</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YmxvZ2dpbmc='); return false;">blogging</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/blogging-with-quarto-and-jupyter/index.html" class="no-external">
-<div class="listing-date">
-Sep 6, 2023
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="11" data-categories="YmxvZ2dpbmc=" data-listing-date-sort="1690959600000" data-listing-file-modified-sort="1792820218774" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="457">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/random-realizations-resurrected/index.html" class="no-external">Random Realizations Resurrected</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('YmxvZ2dpbmc='); return false;">blogging</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/random-realizations-resurrected/index.html" class="no-external">
-<div class="listing-date">
-Aug 2, 2023
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="12" data-categories="cHl0aG9uJTJDZ3JhZGllbnQlMjBib29zdGluZyUyQ3hnYm9vc3QlMkNmcm9tJTIwc2NyYXRjaA==" data-listing-date-sort="1651906800000" data-listing-file-modified-sort="1792820218780" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1178">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/xgboost-from-scratch/index.html" class="no-external">XGBoost from Scratch</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('eGdib29zdA=='); return false;">xgboost</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZnJvbSUyMHNjcmF0Y2g='); return false;">from scratch</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/xgboost-from-scratch/index.html" class="no-external">
-<div class="listing-date">
-May 7, 2022
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="13" data-categories="Z3JhZGllbnQlMjBib29zdGluZyUyQ3hnYm9vc3Q=" data-listing-date-sort="1647158400000" data-listing-file-modified-sort="1792820218777" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2766">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/xgboost-explained/index.html" class="no-external">XGBoost Explained</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('eGdib29zdA=='); return false;">xgboost</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/xgboost-explained/index.html" class="no-external">
-<div class="listing-date">
-Mar 13, 2022
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="14" data-categories="cHl0aG9uJTJDZ3JhZGllbnQlMjBib29zdGluZyUyQ2Zyb20lMjBzY3JhdGNo" data-listing-date-sort="1639382400000" data-listing-file-modified-sort="1792820218766" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2144">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/decision-tree-from-scratch/index.html" class="no-external">Decision Tree from Scratch</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZnJvbSUyMHNjcmF0Y2g='); return false;">from scratch</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/decision-tree-from-scratch/index.html" class="no-external">
-<div class="listing-date">
-Dec 13, 2021
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="15" data-categories="Z3JhZGllbnQlMjBib29zdGluZw==" data-listing-date-sort="1639296000000" data-listing-file-modified-sort="1792820218764" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1793">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/consider-the-decision-tree/index.html" class="no-external">Consider the Decision Tree</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/consider-the-decision-tree/index.html" class="no-external">
-<div class="listing-date">
-Dec 12, 2021
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="16" data-categories="cHl0aG9uJTJDZ3JhZGllbnQlMjBib29zdGluZyUyQ2Zyb20lMjBzY3JhdGNo" data-listing-date-sort="1634972400000" data-listing-file-modified-sort="1792820218771" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1343">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/gradient-boosting-machine-with-any-loss-function/index.html" class="no-external">How to Implement a Gradient Boosting Machine that Works with Any Loss Function</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZnJvbSUyMHNjcmF0Y2g='); return false;">from scratch</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/gradient-boosting-machine-with-any-loss-function/index.html" class="no-external">
-<div class="listing-date">
-Oct 23, 2021
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="17" data-categories="cHl0aG9uJTJDUHlTcGFyayUyQ3R1dG9yaWFs" data-listing-date-sort="1624345200000" data-listing-file-modified-sort="1792820218772" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2456">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/hello-pyspark/index.html" class="no-external">Hello PySpark!</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UHlTcGFyaw=='); return false;">PySpark</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dHV0b3JpYWw='); return false;">tutorial</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/hello-pyspark/index.html" class="no-external">
-<div class="listing-date">
-Jun 22, 2021
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="18" data-categories="Z3JhZGllbnQlMjBib29zdGluZw==" data-listing-date-sort="1619506800000" data-listing-file-modified-sort="1792820218773" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="15" data-listing-word-count-sort="2835">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/how-gradient-boosting-does-gradient-descent/index.html" class="no-external">How Gradient Boosting Does Gradient Descent</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/how-gradient-boosting-does-gradient-descent/index.html" class="no-external">
-<div class="listing-date">
-Apr 27, 2021
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="19" data-categories="Z3JhZGllbnQlMjBib29zdGluZw==" data-listing-date-sort="1611302400000" data-listing-file-modified-sort="1792820218768" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1660">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/get-down-with-gradient-descent/index.html" class="no-external">Get Down with Gradient Descent</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/get-down-with-gradient-descent/index.html" class="no-external">
-<div class="listing-date">
-Jan 22, 2021
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="20" data-categories="cHl0aG9uJTJDZ3JhZGllbnQlMjBib29zdGluZyUyQ2Zyb20lMjBzY3JhdGNo" data-listing-date-sort="1607414400000" data-listing-file-modified-sort="1792820218770" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1186">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/gradient-boosting-machine-from-scratch/index.html" class="no-external">How to Build a Gradient Boosting Machine from Scratch</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhZGllbnQlMjBib29zdGluZw=='); return false;">gradient boosting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZnJvbSUyMHNjcmF0Y2g='); return false;">from scratch</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/gradient-boosting-machine-from-scratch/index.html" class="no-external">
-<div class="listing-date">
-Dec 8, 2020
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="21" data-categories="cHl0aG9uJTJDcGFuZGFzJTJDdHV0b3JpYWw=" data-listing-date-sort="1606291200000" data-listing-file-modified-sort="1792820218757" data-listing-date-modified-sort="1699430400000" data-listing-reading-time-sort="12" data-listing-word-count-sort="2270">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/8020-pandas-tutorial/index.html" class="no-external">The 80/20 Pandas Tutorial</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cGFuZGFz'); return false;">pandas</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dHV0b3JpYWw='); return false;">tutorial</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/8020-pandas-tutorial/index.html" class="no-external">
-<div class="listing-date">
-Nov 25, 2020
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="22" data-categories="YmxvZ2dpbmc=" data-listing-date-sort="1606032000000" data-listing-file-modified-sort="1792820218772" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="632">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/hello-world/index.html" class="no-external">Hello World! And Why I’m Inspired to Start a Blog</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('YmxvZ2dpbmc='); return false;">blogging</div>
-
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/hello-world/index.html" class="no-external">
-<div class="listing-date">
-Nov 22, 2020
-</div>
-</a>
-</div>
-</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+<p><a href="./writing.html">All posts →</a></p>
+
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

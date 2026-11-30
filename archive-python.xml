@@ -27,6 +27,7 @@
 
 
 
+
 <!-- Well, dear reader, while I know you've grown to appreciate the meticulous craftsmanship of the typical Random Realizations article, I've been curious lately whether we might both benefit from a more rapid publication cadence with more incremental and perhaps slightly less polished posts.
 So today we'll give it a try, and you can let me know how it's working for you. -->
 <p>Note from December 2025: Well dear reader, it looks like I wrote this post back in July and forgot to publish it, so here’s my early Christmas present to you. Enjoy!</p>
@@ -1281,6 +1282,7 @@ font-style: inherit;">%"</span>)</span></code></pre></div></div>
   <dc:creator>Matt Bowers</dc:creator>
   <link>https://randomrealizations.com/posts/bayesian-modeling-primer/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -2705,6 +2707,7 @@ font-style: inherit;">'</span>)</span></code></pre></div></div>
 
 
 
+
 <p>Ahh, SHAP. As you know it’s become one of the leading frameworks for explaining ML model predictions. I’d guess it’s popularity is due to its appealing theoretical basis, its universal applicability to any type of ML model, and its easy-to-use python package. SHAP promises to turn your black box ML model into a nice friendly interpretable model. The hilarious irony is that, when I first started using it in my work, SHAP itself was a complete black box to me. In this post, we’ll change all that by diving into the SHAP paper, illuminating the key theoretical ideas behind its development step by step, and implementing it from scratch in python. If you aren’t already familiar with how to compute and interpret SHAP values in practice, I’d recommend that you go check out the <a href="https://shap.readthedocs.io/en/latest/index.html">documentation for the shap python package</a> before diving into this post.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -3714,6 +3717,7 @@ font-style: inherit;">5</span>, :])</span></code></pre></div></div>
   <dc:creator>Matt Bowers</dc:creator>
   <link>https://randomrealizations.com/posts/xgboost-parameter-tuning-with-optuna/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -5084,7 +5088,8 @@ num_boost_round: 1446</code></pre>
 
 
 
-<p>Today we continue the <a href="../../gradient-boosting-series.html">saga on gradient boosting</a> with a down-to-Earth tutorial on the essentials of solving classification problems with XGBoost. We’ll run through two examples: one for binary classification and another for multi-class classification. In both cases I’ll show you how to train XGBoost models using either the scikit-learn interface or the native xgboost training API. Once trained, we’ll evaluate the models with validation data then inspect them with feature importance and partial dependence plots. You can use the XGBoost classification notebook in my <a href="https://github.com/mcb00/ds-templates">ds-templates repository</a> to follow along with your own dataset.</p>
+
+<p>Today we continue the <a href="../../gradient-boosting-series.qmd">saga on gradient boosting</a> with a down-to-Earth tutorial on the essentials of solving classification problems with XGBoost. We’ll run through two examples: one for binary classification and another for multi-class classification. In both cases I’ll show you how to train XGBoost models using either the scikit-learn interface or the native xgboost training API. Once trained, we’ll evaluate the models with validation data then inspect them with feature importance and partial dependence plots. You can use the XGBoost classification notebook in my <a href="https://github.com/mcb00/ds-templates">ds-templates repository</a> to follow along with your own dataset.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="https://randomrealizations.com/posts/xgboost-for-classification-in-python/xgboost-classification-main.jpg" class="img-fluid figure-img"></p>
