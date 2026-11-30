@@ -29,11 +29,11 @@ website:
   page-navigation: true
   sidebar:
     - id: gradient-boosting
-      title: "Gradient Boosting Handbook"
-      header: "Gradient Boosting Handbook"
+      title: "The Art of Gradient Boosting"
+      header: "The Art of Gradient Boosting"
       contents:
-        - text: "Gradient Boosting Handbook"
-          href: handbooks/gradient-boosting/gradient-boosting.qmd
+        - text: "The Art of Gradient Boosting"
+          href: books/gradient-boosting/gradient-boosting.qmd
         - section: "Part I — Foundations"
           contents:
             - text: "1. Gradient Boosting Intuition"
@@ -72,8 +72,8 @@ website:
     right:
       - text: Writing
         href: writing.qmd
-      - text: Handbooks
-        href: handbooks/index.qmd
+      - text: Books
+        href: books/index.qmd
       - text: About
         href: about.qmd
       - text: Subscribe

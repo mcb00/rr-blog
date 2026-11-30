@@ -7,7 +7,7 @@ listing:
   categories: true
   sort-ui: true
   filter-ui: true
-  fields: [date, title, description, categories, image]
+  fields: [date, title, description, categories]
   page-size: 30
   feed: true
 page-layout: full

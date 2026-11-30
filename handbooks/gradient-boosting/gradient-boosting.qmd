@@ -1,8 +1,8 @@
 ---
-title: "The Gradient Boosting Handbook"
+title: "The Art of Gradient Boosting"
+subtitle: "*Trees All the Way Down*"
 sidebar: gradient-boosting
 ---
-
 
 Gradient boosting models are the workhorses of the predictive modeling world.
 They are the go-to first choice for regression and classification problems on tabular data.

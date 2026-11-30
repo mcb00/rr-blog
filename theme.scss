@@ -155,8 +155,8 @@ body.quarto-dark div.sourceCode {
 // "All posts" link after listing
 .quarto-listing + p a,
 #recent-posts + p a {
-  font-size: 0.88rem;
-  font-weight: 500;
+  font-size: 1.05rem;
+  font-weight: 600;
 }
 
 // Navbar: white in light with a subtle border; blend into dark body
@@ -168,4 +168,38 @@ body.quarto-dark div.sourceCode {
 body.quarto-dark .navbar {
   background-color: #222831 !important;
   border-bottom: 1px solid rgba(255,255,255,0.07);
+
+  .navbar-title {
+    color: #ffffff !important;
+  }
+
+  .nav-link {
+    color: rgba(255, 255, 255, 0.75) !important;
+
+    &:hover,
+    &:focus {
+      color: #ffffff !important;
+    }
+
+    &.active {
+      color: #ffffff !important;
+      font-weight: 600;
+    }
+  }
+
+  .navbar-toggler {
+    color: rgba(255, 255, 255, 0.75);
+    border-color: rgba(255, 255, 255, 0.15);
+  }
+
+  .quarto-navigation-tool,
+  #quarto-search .aa-SubmitButton,
+  #quarto-search button {
+    color: rgba(255, 255, 255, 0.75) !important;
+
+    &:hover,
+    &:focus {
+      color: #ffffff !important;
+    }
+  }
 }

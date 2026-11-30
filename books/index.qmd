@@ -1,0 +1,18 @@
+---
+title: "Books"
+page-layout: article
+title-block-banner: false
+---
+
+
+---
+
+### [**The Art of Gradient Boosting**](gradient-boosting/gradient-boosting.qmd)
+
+Intuitive and uncompromising explanations of the theory, clear implementations of the key algorithms, and how to use the modern gradient boosting libraries to solve applied problems at a world class level.
+Readers say it's the best reference on the subject anywhere on the internet.
+
+- **Part I** — Foundations
+- **Part II** — Decision Trees
+- **Part III** — XGBoost
+- **Part IV** — Solving Applied Problems
