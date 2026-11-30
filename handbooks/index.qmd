@@ -4,17 +4,15 @@ page-layout: article
 title-block-banner: false
 ---
 
-Handbooks are structured, long-form works — each one a self-contained guide to a topic, built from individual posts collected into a coherent reading order.
 
 ---
 
 ### [The Gradient Boosting Handbook](gradient-boosting/gradient-boosting.qmd)
 
-A complete guide to gradient boosting: the mathematics, the algorithms, and the practice. 12 chapters across four parts.
+Intuitive and uncompromising explanation of the theory, clear implementations of the key algorithms, and how to use the modern gradient boosting libraries to solve applied problems at a world class level.
+Readers say it's the best reference on the subject anywhere on the internet.
 
-| Part | Chapters |
-|------|----------|
-| I — Gradient Boosting Foundations | Intuition, gradient descent, GBM as gradient descent, loss functions, multi-class classification |
-| II — Decision Trees | Why decision trees, decision tree from scratch |
-| III — XGBoost Theory | Deriving XGBoost, XGBoost from scratch |
-| IV — In Practice | Regression, classification, hyperparameter tuning |
+- **Part I** — Foundations
+- **Part II** — Decision Trees
+- **Part III** — XGBoost
+- **Part IV** — Solving Applied Problems

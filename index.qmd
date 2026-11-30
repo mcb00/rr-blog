@@ -19,33 +19,38 @@ page-layout: article
 title-block-banner: false
 ---
 
-Writing on machine learning, statistics, and the mathematical ideas underneath the tools — with working code and enough depth to be useful.
+Well hello there, welcome to *Random Realizations*!
+This is my little corner of the internet where I write mostly about the data science  topics I've been learning.
+You can of course browse the listing of [blog posts](/writing.qmd), go deep in one of the [handbooks](/handbooks/index.qmd), and [subscribe](/subscribe.qmd) to get an email from me about once a year.
 
 ---
 
-## Handbooks
-
-Structured, long-form guides — each one a self-contained path through a topic.
 
 ::: {.handbook-entry}
 [**The Gradient Boosting Handbook**](handbooks/gradient-boosting/gradient-boosting.qmd)
 
-A complete guide to gradient boosting: the mathematics, the algorithms, and the practice. From intuition and from-scratch implementations to XGBoost theory and applied techniques. 12 chapters across four parts.
+Intuitive and uncompromising explanation of the theory, clear implementations of the key algorithms, and how to use the modern gradient boosting libraries to solve applied problems at a world class level.
+Readers say it's the best reference on the subject anywhere on the internet.
+
 :::
 
 ---
+
+## Topics
+
+[gradient boosting](writing.qmd#category=gradient%20boosting) · [xgboost](writing.qmd#category=xgboost) · [from scratch](writing.qmd#category=from%20scratch) · [statistics](writing.qmd#category=statistics) · [bayesian](writing.qmd#category=bayesian) · [causal inference](writing.qmd#category=causal%20inference) · [python](writing.qmd#category=python)
+
+--- 
 
 ## Recent Posts
 
 ::: {#recent-posts}
 :::
 
-[All posts →](archive.html)
+[All posts →](writing.qmd)
 
----
 
-## Topics
 
-[gradient boosting](archive.html#category=gradient-boosting) · [xgboost](archive.html#category=xgboost) · [from scratch](archive.html#category=from-scratch) · [statistics](archive.html#category=statistics) · [bayesian](archive.html#category=bayesian) · [causal inference](archive.html#category=causal-inference) · [python](archive.html#category=python)
+
 
 

@@ -33,9 +33,9 @@ website:
       contents:
         - text: "Gradient Boosting Handbook"
           href: handbooks/gradient-boosting/gradient-boosting.qmd
-        - section: "Part I — Gradient Boosting Foundations"
+        - section: "Part I — Foundations"
           contents:
-            - text: 1. Gradient Boosting Intuition"
+            - text: "1. Gradient Boosting Intuition"
               href: posts/gradient-boosting-machine-from-scratch/index.html
             - text: "2. Gradient Descent"
               href: posts/get-down-with-gradient-descent/index.html
@@ -51,13 +51,13 @@ website:
               href: posts/consider-the-decision-tree/index.html
             - text: "7. Decision Tree from Scratch"
               href: posts/decision-tree-from-scratch/index.html
-        - section: "Part III — XGBoost Theory"
+        - section: "Part III — XGBoost"
           contents:
-            - text: "8. Deriving XGBoost"
+            - text: "8. XGBoost Explained"
               href: posts/xgboost-explained/index.html
             - text: "9. XGBoost from Scratch"
               href: posts/xgboost-from-scratch/index.html
-        - section: "Part IV — Gradient Boosting in Practice"
+        - section: "Part IV — Solving Applied Problems"
           contents:
             - text: "10. Regression"
               href: posts/xgboost-for-regression-in-python/index.html
@@ -69,12 +69,14 @@ website:
     background: dark
     logo: logo.png
     right:
+      - text: Writing
+        href: writing.qmd
+      - text: Handbooks
+        href: handbooks/index.qmd
       - text: About
         href: about.qmd
       - text: Subscribe
         href: subscribe.qmd
-      - text: Handbooks
-        href: handbooks/index.qmd
       
     tools:
       - icon: github

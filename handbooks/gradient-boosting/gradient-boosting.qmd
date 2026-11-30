@@ -12,19 +12,14 @@ Even in a world with deep nets and generative AI, these algorithms still easily 
 If you are a data science practicioner or researcher, It is therefore worth developing a deep understanding of how these models work and how to use them effectively.
 This book will help you do both.
 
-In Part I, we develop the intuition behind the classic gradient boosting algorithms by working through the key mathematical concepts from the original gradient boosting paper and implementing the algorithms from scratch.
-
-In Part II, we break down the decision tree, implementing it from scratch and discussing why it works so well in ensembles.
-
-In Part III, we build the intuition behind XGBoost, walking through derivations of the key ideas in the paper and implementing the core statistical learning algorithm from scratch.
-
-In Part IV, I give you my practical techniques for solving real machine learning problems with XGBoost, including regression, classification, hyperparameter tuning, and interpretability.
 
 ---
 
 ## Contents
 
-**Part I — Gradient Boosting Foundations**
+**Part I — Foundations**
+
+In Part I, we develop the intuition behind the classic gradient boosting algorithms by working through the key mathematical concepts from the original gradient boosting paper and implementing the algorithms from scratch.
 
 1. [Gradient Boosting Intuition](../../posts/gradient-boosting-machine-from-scratch/index.html)
 2. [Gradient Descent](../../posts/get-down-with-gradient-descent/index.html)
@@ -34,17 +29,37 @@ In Part IV, I give you my practical techniques for solving real machine learning
 
 **Part II — Decision Trees**
 
+In Part II, we break down the decision tree, implementing it from scratch and discussing why it works so well in ensembles.
+
 6. [Why Boost with Decision Trees](../../posts/consider-the-decision-tree/index.html)
 7. [Decision Tree from Scratch](../../posts/decision-tree-from-scratch/index.html)
 
-**Part III — XGBoost Theory**
+**Part III — XGBoost**
 
-8. [Deriving XGBoost](../../posts/xgboost-explained/index.html)
+In Part III, we build the intuition behind XGBoost, walking through derivations of the key ideas in the paper and implementing the core statistical learning algorithm from scratch.
+
+8. [XGBoost Explained](../../posts/xgboost-explained/index.html)
 9. [XGBoost from Scratch](../../posts/xgboost-from-scratch/index.html)
 
-**Part IV — Gradient Boosting in Practice**
+**Part IV — Solving Applied Problems**
+
+In Part IV, I give you my practical techniques for solving applied machine learning problems with gradient boosting models, including regression, classification, hyperparameter tuning, and interpretability.
 
 10. [Regression](../../posts/xgboost-for-regression-in-python/index.html)
 11. [Classification](../../posts/xgboost-for-classification-in-python/index.html)
 12. [Hyperparameter Tuning](../../posts/xgboost-parameter-tuning-with-optuna/index.html)
 
+---
+
+## What readers say
+
+Here are some of my favorite reader comments about the material:
+
+> My gosh I am a PhD student and looking to understand the XGBoost model and I read and watched tons of material on the topic and none of it even come close to the explanation you gave here. 
+— Nghia
+
+>  Fantastic dive into XGBoost--thanks to your help, I better understand how gradient boosting works and the math behind XGBoost. For years, I read many blog posts that attempted to explain how XGBoost works, and your series on XGBoost and gradient boosting are the best ones I have encountered. Much appreciated \ 
+— Alex
+
+> I love you, awesome guide! \ 
+ — Anonymous
