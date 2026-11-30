@@ -26,6 +26,7 @@ website:
     image-height: 630
     title: "Random Realizations"
     description: "A blog about data science, statistics, machine learning, and the scientific method"
+  page-navigation: true
   sidebar:
     - id: gradient-boosting
       title: "Gradient Boosting Handbook"
