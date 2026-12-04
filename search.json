@@ -14,18 +14,11 @@
     "text": "Well hello there, welcome to Random Realizations! This is my little corner of the internet where I write mostly about the data science topics I’ve been learning. You can of course browse the listing of blog posts, go deep in one of the books, and subscribe to get an email from me about once a year."
   },
   {
-    "objectID": "index.html#books",
-    "href": "index.html#books",
+    "objectID": "index.html#book",
+    "href": "index.html#book",
     "title": "Random Realizations",
-    "section": "Books",
-    "text": "Books\n\nThe Art of Gradient Boosting\nIntuitive and uncompromising explanations of the theory, clear implementations of the key algorithms, and how to use the modern gradient boosting libraries to solve applied problems at a world class level. Readers say it’s the best reference on the subject anywhere on the internet."
-  },
-  {
-    "objectID": "index.html#featured-posts",
-    "href": "index.html#featured-posts",
-    "title": "Random Realizations",
-    "section": "Featured Posts",
-    "text": "Featured Posts\n\nThe Ultimate Guide to XGBoost Parameter Tuning\nXGBoost from Scratch\nXGBoost for Binary and Multi-Class Classification in Python\nSHAP from Scratch\nBayesian Modeling Primer"
+    "section": "Book",
+    "text": "Book\n\nThe Art of Gradient Boosting\nIntuitive and uncompromising explanations of the theory, clear implementations of the key algorithms, and how to use the modern gradient boosting libraries to solve applied problems at a world class level. Readers say it’s the best reference on the subject anywhere on the internet."
   },
   {
     "objectID": "index.html#topics",
@@ -33,6 +26,13 @@
     "title": "Random Realizations",
     "section": "Topics",
     "text": "Topics\ngradient boosting · xgboost · from scratch · statistics · bayesian · causal inference · python"
+  },
+  {
+    "objectID": "index.html#featured-posts",
+    "href": "index.html#featured-posts",
+    "title": "Random Realizations",
+    "section": "Featured Posts",
+    "text": "Featured Posts\n\nThe Ultimate Guide to XGBoost Parameter Tuning\nXGBoost from Scratch\nXGBoost for Binary and Multi-Class Classification in Python\nSHAP from Scratch\nBayesian Modeling Primer"
   },
   {
     "objectID": "index.html#recent-posts",
@@ -58,6 +58,17 @@
     "title": "The Art of Gradient Boosting",
     "section": "Contents",
     "text": "Contents\nPart I — Foundations\nIn Part I, we develop the intuition behind the classic gradient boosting algorithms by working through the key mathematical concepts from the original gradient boosting paper and implementing the algorithms from scratch.\n\nGradient Boosting Intuition\nGradient Descent\nGradient Boosting as Gradient Descent\nLoss Functions\nMulti-Class Classification\n\nPart II — Decision Trees\nIn Part II, we break down the decision tree, implementing it from scratch and discussing why it works so well in ensembles.\n\nWhy Boost with Decision Trees\nDecision Tree from Scratch\n\nPart III — XGBoost\nIn Part III, we build the intuition behind XGBoost, walking through derivations of the key ideas in the paper and implementing the core statistical learning algorithm from scratch.\n\nXGBoost Explained\nXGBoost from Scratch\n\nPart IV — Solving Applied Problems\nIn Part IV, I give you my practical techniques for solving applied machine learning problems with gradient boosting models, including regression, classification, hyperparameter tuning, and interpretability.\n\nRegression\nClassification\nHyperparameter Tuning",
+    "crumbs": [
+      "Writing",
+      "The Art of Gradient Boosting"
+    ]
+  },
+  {
+    "objectID": "books/gradient-boosting/gradient-boosting.html#references",
+    "href": "books/gradient-boosting/gradient-boosting.html#references",
+    "title": "The Art of Gradient Boosting",
+    "section": "References",
+    "text": "References\n\nBreiman, L., Friedman, J. H., Olshen, R. A., & Stone, C. J. (1984). Classification and Regression Trees. Wadsworth & Brooks/Cole Advanced Books & Software.\nChen, T., & Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. In Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (pp. 785–794). arXiv:1603.02754.\nFriedman, J. H. (2001). Greedy Function Approximation: A Gradient Boosting Machine. The Annals of Statistics, 29(5), 1189–1232. https://statweb.stanford.edu/~jhf/ftp/trebst.pdf\nFriedman, J., Hastie, T., & Tibshirani, R. (2000). Additive Logistic Regression: A Statistical View of Boosting. The Annals of Statistics, 28(2), 337–407. https://www.researchgate.net/publication/228776646_Additive_Logistic_Regression_A_Statistical_View_of_Boosting",
     "crumbs": [
       "Writing",
       "The Art of Gradient Boosting"
