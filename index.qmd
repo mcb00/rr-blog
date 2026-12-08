@@ -19,9 +19,8 @@ page-layout: article
 title-block-banner: false
 ---
 
-Well hello there, welcome to *Random Realizations*!
-This is my little corner of the internet where I write mostly about the data science  topics I've been learning.
-You can of course browse the listing of [blog posts](/writing.qmd), go deep in one of the [books](/books/index.qmd), and [subscribe](/subscribe.qmd) to get an email from me about once a year.
+Well hello there, welcome to *Random Realizations*,
+my corner of the internet where I write about data science.
 
 ---
 
