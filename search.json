@@ -11,14 +11,14 @@
     "href": "index.html",
     "title": "Random Realizations",
     "section": "",
-    "text": "Well hello there, welcome to Random Realizations! This is my little corner of the internet where I write mostly about the data science topics I’ve been learning. You can of course browse the listing of blog posts, go deep in one of the books, and subscribe to get an email from me about once a year."
+    "text": "Well hello there, welcome to Random Realizations, my corner of the internet where I write about data science."
   },
   {
     "objectID": "index.html#book",
     "href": "index.html#book",
     "title": "Random Realizations",
     "section": "Book",
-    "text": "Book\n\nThe Art of Gradient Boosting\nIntuitive and uncompromising explanations of the theory, clear implementations of the key algorithms, and how to use the modern gradient boosting libraries to solve applied problems at a world class level. Readers say it’s the best reference on the subject anywhere on the internet."
+    "text": "Book\n\nThe Art of Gradient Boosting\nA book-like series of posts on gradient boosting organized into chapters in four parts with intuitive and uncompromising explanations of the theory, clear implementations of the key algorithms, and demonstrations of how to use the modern gradient boosting libraries to solve applied problems at a world class level. Readers have said it’s the best reference on the subject anywhere on the internet."
   },
   {
     "objectID": "index.html#topics",
@@ -1768,7 +1768,7 @@
     "href": "books/index.html",
     "title": "Books",
     "section": "",
-    "text": "The Art of Gradient Boosting\nIntuitive and uncompromising explanations of the theory, clear implementations of the key algorithms, and how to use the modern gradient boosting libraries to solve applied problems at a world class level. Readers say it’s the best reference on the subject anywhere on the internet.\n\nPart I — Foundations\nPart II — Decision Trees\nPart III — XGBoost\nPart IV — Solving Applied Problems"
+    "text": "The Art of Gradient Boosting\nA book-like series of posts on gradient boosting organized into chapters in four parts with intuitive and uncompromising explanations of the theory, clear implementations of the key algorithms, and demonstrations of how to use the modern gradient boosting libraries to solve applied problems at a world class level. Readers have said it’s the best reference on the subject anywhere on the internet.\n\nPart I — Foundations\nPart II — Decision Trees\nPart III — XGBoost\nPart IV — Solving Applied Problems"
   },
   {
     "objectID": "about.html",
